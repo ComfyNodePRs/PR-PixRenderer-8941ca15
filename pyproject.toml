@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pixrenderer"
-version = "1.0.0"
+version = "1.0.1"
 description = "PixRenderer: VAE-Free Streaming Generative Reference Rendering"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -15,8 +15,8 @@ dependencies = [
   "torch>=2.6",
   "numpy>=1.26",
   "safetensors>=0.4",
-  "huggingface_hub>=1.0",
-  "transformers>=5.0",
+  "huggingface_hub>=0.26",
+  "transformers>=4.50.3",
   "sentencepiece>=0.2",
   "ftfy>=6.1",
   "opencv-python-headless>=4.9",
@@ -24,9 +24,18 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-train = ["diffusers>=0.35", "accelerate>=1.0", "av>=12", "lpips>=0.1.4", "pyyaml>=6"]
-eval = ["onnxruntime-gpu>=1.20"]
+train = ["transformers>=5.0", "diffusers>=0.35", "accelerate>=1.0", "av>=12", "lpips>=0.1.4", "pyyaml>=6"]
+eval = ["transformers>=5.0", "onnxruntime-gpu>=1.20"]
 dev = ["pytest>=8.0", "ruff>=0.8"]
+
+[project.urls]
+Repository = "https://github.com/Enderfga/PixRenderer"
+Documentation = "https://github.com/Enderfga/PixRenderer/blob/main/comfyui/README.md"
+"Bug Tracker" = "https://github.com/Enderfga/PixRenderer/issues"
+
+[tool.comfy]
+PublisherId = "enderfga"
+DisplayName = "PixRenderer"
 
 [tool.setuptools.packages.find]
 include = ["pixrenderer*"]
