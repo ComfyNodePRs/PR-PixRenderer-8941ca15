@@ -108,6 +108,18 @@ The two-GPU engine with 8-bit weights behind the paper's 25.65 FPS is not part o
 | **Offline model** | PixRenderer-Bi renders all frames together, for higher quality | `--variant offline` |
 | **4K** | A second pass takes the finished clip to 3840×2112 | `--upscale` |
 
+## Community
+
+Thank you to everyone building on PixRenderer!
+
+- 🍎 **PixRenderer now runs on a Mac!** Huge thanks to [@vanch007](https://github.com/vanch007) for
+  [mlx-pixrenderer](https://github.com/vanch007/mlx-pixrenderer), a pure MLX port to Apple Silicon that needs no CUDA and no
+  PyTorch. The [Q4](https://huggingface.co/vanch007/PixRenderer-MLX-Q4) weights bring peak memory down to just 14.45 GiB, so
+  it runs smoothly on a 24 GB Mac, and [Q8](https://huggingface.co/vanch007/PixRenderer-MLX-Q8) stays even closer to the
+  original.
+
+Built something with PixRenderer? We would love to see it! Open an issue or a pull request and we will add it here.
+
 ## Citation
 
 If you use PixRenderer in your research, please cite our paper.
